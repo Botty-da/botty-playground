@@ -1,0 +1,47 @@
+/* 中央ロビー（index.html）だけの見た目。色は、ゲームの中のロビーの夕方から */
+:root{--ink:#1b1233;--light:#f1eaf8;--float:#c8501e;--sun:#ffc861;--aqua:#6ff0ee}
+html{background:#120b22;scroll-padding-top:51px}
+@media(max-width:1000px){html{scroll-padding-top:86px}}
+.top{background:#1b1233}
+
+/* 景色。画面いっぱいに広げ、名札は絵と一緒に動く */
+.lobby{padding:0;height:100svh;min-height:560px;overflow:hidden;background:#123a40}
+.view{position:absolute;left:50%;bottom:0;translate:-50% 0;width:max(100vw,calc(max(100svh,560px)*16/9));aspect-ratio:16/9}
+.view img{width:100%;height:100%;display:block}
+.view h1{position:absolute;translate:-50% -50%;white-space:nowrap;font-size:clamp(44px,6.4vw,104px);color:var(--sun);text-shadow:.06em .06em 0 #2a1608}
+.view h1 span{color:var(--aqua);text-shadow:.06em .06em 0 #0a2f38}
+.tag{position:absolute;translate:-50% -100%;padding:5px 14px;background:rgba(18,11,34,.78);font:clamp(17px,1.7vw,25px)/1.35 var(--dot);text-align:center;text-decoration:none;white-space:nowrap}
+.tag::after{content:"";position:absolute;left:50%;top:0;width:max(100%,8vw);height:19vh;translate:-50% 0}   /* 人の体も押せる */
+.tag small{display:block;font-size:.72em;color:#cfc4dc}
+.tag.open{color:var(--aqua)}
+.tag:hover,.tag:focus-visible{background:var(--ink);box-shadow:0 0 0 3px currentColor}
+.door{position:absolute;z-index:2;left:0;right:0;bottom:44px;display:flex;justify-content:center;padding:0 18px}
+.door .join{margin:0;background:rgba(27,18,51,.92)}
+.door .join dl{display:flex;flex-wrap:wrap;gap:2px 34px}.door .join dl div{gap:12px}.door .join dt{min-width:0;white-space:nowrap;color:#bfb0d6}
+
+.g1{--c:#12343a}.g2{--c:#a981a5;color:var(--ink);padding-top:60px}.g3{--c:#33215a}.g4{--c:#22163f}.g5{--c:#120b22;padding-bottom:70px}
+.g1 .in{max-width:1080px;padding-right:0}.g2 .in{max-width:1240px;padding-right:0}.g3 .in,.g4 .in,.g5 .in{padding-right:0}
+
+.game{display:grid;grid-template-columns:1.35fr 1fr;gap:20px 40px;align-items:center;margin-top:34px}
+.game+.game{margin-top:64px;grid-template-columns:1fr 1.35fr}.game+.game img{order:2}
+.game img{width:100%;height:auto;display:block}
+.game h3{font-size:clamp(26px,3.4vw,38px);margin:0 0 10px}
+.wait{font:17px var(--dot);color:var(--sun)}
+.next{margin-top:60px;padding-top:22px;border-top:2px solid rgba(255,255,255,.2);max-width:none}
+
+/* 島の全体がいつも画面に入る大きさ。滝の下の端は、ぼかして消す */
+.isle{display:block;width:100%;height:auto;max-height:calc(100svh - 150px);object-fit:contain;-webkit-mask:linear-gradient(#000 84%,transparent 99%);mask:linear-gradient(#000 84%,transparent 99%)}
+.g2 .in{display:grid;grid-template-columns:1.5fr 1fr;gap:20px 48px;align-items:center}
+.g2 .in p{font-size:18px}
+.g3 li::marker,.g4 li::marker{color:var(--sun)}
+.steps li::before{background:var(--sun);color:var(--ink)}.steps li:not(:last-child)::after{background:var(--sun)}
+
+@media(max-aspect-ratio:4/5){
+ .view{width:max(100vw,calc(max(100svh,560px)*9/17));aspect-ratio:9/17}
+ .view h1{font-size:clamp(38px,11vw,84px)}
+ .tag{font-size:clamp(14px,3.9vw,24px);padding:4px 8px}.tag::after{width:max(100%,18vw);height:14vh}
+}
+@media(max-width:760px){
+ .game,.game+.game,.g2 .in{grid-template-columns:1fr}.game+.game img{order:0}
+ .door{bottom:30px}.door .join{padding:12px 16px;gap:10px;width:100%}.door .join dl{display:block}
+}

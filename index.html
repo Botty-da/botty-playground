@@ -3,17 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>はじめに | Botty Fishing!</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<title>BottyPlayground | 中央ロビー</title>
+<meta name="description" content="いくつかのゲームで遊べる、マインクラフトのサーバー。中央ロビーから、好きなゲームへ。">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="view.css">
 </head>
 <body>
-<nav><a href="index.html" aria-current="page">はじめに</a><a href="fishing.html">釣り</a><a href="shop.html">お金と買い物</a><a href="pet.html">ペット</a><a href="island.html">島と村人</a><a href="tips.html">便利な機能</a><a href="join.html">参加と報告</a></nav>
-<header><h1>Botty Fishing!</h1><p>自分だけの島で釣りをして、魚を売り、好きなものを買って遊ぶMinecraftワールドです。</p><div class="sea"><span id="bobber"></span></div></header>
-<main><section><h2>遊びの流れ</h2><ol><li>釣竿で魚を釣る</li><li>魚を売ってお金にする</li><li>お金で釣竿・アイテム・ペットを買う</li><li>くり返して、釣りレベルを上げる</li></ol></section>
-<section><h2>最初にやること</h2><ol><li>持ち物の右下にある「メニュー」を手に持って右クリックします。</li><li>「ワールドの説明書」を読みます。</li><li>釣具屋のおじさんから、無料の釣竿をもらいます。</li></ol></section>
+<a class="skip" href="#games">本文へ</a>
+
+<header class="top">
+  <a class="name" href="#top">BottyPlayground</a>
+  <nav aria-label="ページの中">
+    <a href="#games">ゲーム</a><a href="#lobby">中央ロビー</a><a href="#join">入り方</a><a href="#rule">決まり</a><a href="#help">困った時</a>
+  </nav>
+</header>
+
+<main>
+<section class="lobby" id="top">
+  <div class="view">
+    <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="img/lobby_tall.webp" width="900" height="1700">
+      <img src="img/lobby.webp" width="1920" height="1080" alt="夕方の中央ロビー。光る世界樹の前に、ゲームの入口になる人が3人立っている">
+    </picture>
+    <h1 class="at-name"><span>Botty</span>Playground</h1>
+    <a class="tag open at-fishing" href="fishing.html">つり島ぐらし</a>
+    <a class="tag at-tower" href="#tower">試練の塔<small>準備中</small></a>
+    <a class="tag at-soon" href="#soon">準備中</a>
+  </div>
+  <div class="door">
+    <div class="join">
+      <dl>
+        <div><dt>マイクラ</dt><dd>Java版 26.3</dd></div>
+        <div><dt>アドレス</dt><dd id="addr">Discordに書いてあります</dd></div>
+      </dl>
+      <button id="copy" type="button" hidden>アドレスをコピー</button>
+    </div>
+  </div>
+</section>
+
+<section class="g1" id="games">
+  <div class="in">
+    <h2>遊べるゲーム</h2>
+    <article class="game">
+      <a href="fishing.html" tabindex="-1" aria-hidden="true"><img src="img/harbor.webp" width="1400" height="880" alt="" loading="lazy"></a>
+      <div>
+        <h3>つり島ぐらし</h3>
+        <p>自分だけの島で釣りをして、売って、島を育てます。魚は93種類。ペットも連れて歩けます。</p>
+        <p class="go"><a class="btn" href="fishing.html">遊び方を見る</a></p>
+      </div>
+    </article>
+    <article class="game" id="tower">
+      <img src="img/tower.webp" width="1200" height="800" alt="" loading="lazy">
+      <div>
+        <h3>試練の塔</h3>
+        <p>1階ごとに能力を選んで、どこまで登れるかに挑みます。</p>
+        <p class="wait">準備中です。まだ入れません。</p>
+      </div>
+    </article>
+    <p class="next" id="soon">3人目の人も準備中です。新しいゲームができたら、「更新情報」でお知らせします。</p>
+  </div>
+</section>
+
+<section class="g2" id="lobby">
+  <div class="in">
+    <img class="isle" src="img/island.webp" width="1343" height="1227" alt="空に浮かぶ中央ロビーの島。滝が落ち、桜と光る木が生えている" loading="lazy">
+    <div>
+      <h2>中央ロビー</h2>
+      <p>サーバーに入ると、最初に着く場所です。空に浮かぶ島で、いつも夕方です。</p>
+      <p>正面に立っている人をクリックすると、そのゲームへ移動します。持ち物の右下にある「メニュー」から、いつでもここへ戻れます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="g3" id="join">
+  <div class="in">
+    <h2>入り方</h2>
+    <ol class="steps">
+      <li><b>Java版 26.3 を用意する</b>ほかの版では入れません。MODはいりません。</li>
+      <li><b>アドレスを入れる</b>アドレスはDiscordに書いてあります。「マルチプレイ」の「サーバーを追加」に入れます。</li>
+      <li><b>リソースパックは「はい」</b>道具や敵の絵が入っています。</li>
+      <li><b>遊びたいゲームの人をクリック</b>中央ロビーの正面に立っています。</li>
+    </ol>
+  </div>
+</section>
+
+<section class="g4" id="rule">
+  <div class="in">
+    <h2>決まり</h2>
+    <ul class="must">
+      <li>人がいやがることはしない。</li>
+      <li>バグを見つけたら、使わずに知らせる。</li>
+      <li>ゲームを有利にする改造や自動の操作は使わない。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="g5" id="help">
+  <div class="in">
+    <h2>困った時</h2>
+    <details><summary>サーバーに入れない</summary><p>マイクラがJava版の26.3か確かめてください。サーバーが閉じている時間もあります。アドレスは変わることがあるので、Discordで新しい物を確かめてください。</p></details>
+    <details><summary>道具や魚の絵がおかしい</summary><p>リソースパックが入っていません。サーバーの一覧でこのサーバーを選び、「編集」から「サーバーリソースパック」を「有効」にして、入り直してください。</p></details>
+    <details><summary>急に切れた</summary><p>毎朝5時ごろに、知らせてから再起動することがあります。1分ほど待って、入り直してください。記録は残っています。</p></details>
+    <p id="report" hidden><a class="btn" href="#">バグや要望を送る</a></p>
+    <h3>更新情報</h3>
+    <ul id="news" class="news"></ul>
+  </div>
+</section>
 </main>
-<footer>Botty Fishing! は非公式のワールドで、Mojang や Microsoft とは関係ありません。</footer>
+
+<footer><p>BottyPlayground は非公式のサーバーで、Mojang や Microsoft とは関係ありません。</p><a href="#top">いちばん上に戻る</a></footer>
+<script src="settings.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

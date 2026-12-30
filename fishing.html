@@ -3,18 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>釣り | Botty Fishing!</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<title>つり島ぐらし | BottyPlayground</title>
+<meta name="description" content="自分の島で釣りをして、売って、島を育てるゲーム「つり島ぐらし」の遊び方。BottyPlayground で遊べます。">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><a href="index.html">はじめに</a><a href="fishing.html" aria-current="page">釣り</a><a href="shop.html">お金と買い物</a><a href="pet.html">ペット</a><a href="island.html">島と村人</a><a href="tips.html">便利な機能</a><a href="join.html">参加と報告</a></nav>
-<header><h1>釣り</h1><p>釣れる魚は、ワールドで確かめてください。</p><div class="sea"><span id="bobber"></span></div></header>
-<main><section><h2>レベルと経験値</h2><ul><li>魚を釣るとEXPがもらえます。</li><li>レア度の高い魚ほど、もらえるEXPが多くなります。</li><li>釣りレベルが上がると、レア度の高い魚が釣れるようになります(5レベルごと)。</li></ul></section>
-<section><h2>釣竿</h2><ul><li>釣具屋のおじさんから買えます。</li><li>釣竿ごとに能力が違うので、よく読んで選びましょう。</li><li>道具の耐久力は減りません。</li></ul></section>
-<section><h2>釣竿の効果</h2><table><tr><th>表示</th><th>効果</th></tr><tr><td>biting I / II / III</td><td>魚が食いつくまでが短くなる。数字が大きいほど早い</td></tr><tr><td>double get chance</td><td>表示の確率で、もう1匹追加で釣れる</td></tr><tr><td>get exp</td><td>もらえるEXPが表示の倍率になる</td></tr><tr><td>star lottery</td><td>★の抽選を表示の回数行い、一番高い★になる</td></tr></table></section>
+<a class="skip" href="#start">本文へ</a>
+
+<header class="top">
+  <a class="name" href="index.html">BottyPlayground</a>
+  <nav aria-label="ページの中">
+    <a href="#start">始め方</a><a href="#fish">釣り</a><a href="#shop">お店</a><a href="#pet">ペット</a><a href="#island">島</a><a href="#book">お題と図鑑</a><a href="#rule">違う所</a><a href="#help">困った時</a>
+  </nav>
+</header>
+
+<div class="line" aria-hidden="true"><i></i><b><span id="depth">0</span>m</b></div>
+
+<main>
+<section class="sky" id="top">
+  <div class="in">
+    <h1>釣って、売って、<br>島を育てる。</h1>
+    <p class="lead">「つり島ぐらし」は、自分だけの島でのんびり釣りをする、BottyPlayground のゲームの1つです。</p>
+    <p class="go"><a class="btn" href="index.html#join">サーバーへの入り方</a></p>
+  </div>
+  <img class="rod" src="img/rod.png" alt="">
+</section>
+
+<section class="d1" id="start">
+  <div class="swim" aria-hidden="true"><img src="img/iwashi.png" alt=""><img src="img/iwashi.png" alt=""><img src="img/iwashi.png" alt=""><img src="img/saba.png" alt=""></div>
+  <div class="in">
+    <h2>始め方</h2>
+    <ol class="steps">
+      <li><b>「つり島ぐらし」の人をクリック</b>中央ロビーの真ん中に立っている、釣竿を持った人です。</li>
+      <li><b>案内人をクリック</b>小さな無人島に着きます。ここから自分の島へ行けます。</li>
+      <li><b>海で釣ってみる</b>最初の釣竿は、もう持っています。</li>
+    </ol>
+  </div>
+</section>
+
+<section class="d2" id="fish">
+  <div class="swim b" aria-hidden="true"><img src="img/aji.png" alt=""><img src="img/bera.png" alt=""><img src="img/tai.png" alt=""></div>
+  <div class="in">
+    <h2>釣り</h2>
+    <p>魚には★が付いています。★が多いほど、高く売れて、EXPも多くもらえます。</p>
+    <p>釣りレベルが5上がるごとに、★の多い魚が釣れやすくなります。レベルは100まであります。</p>
+    <h3>釣竿の説明の読み方</h3>
+    <table>
+      <tr><th scope="row">biting I〜III</th><td>魚が早く食いつく。数字が大きいほど早い</td></tr>
+      <tr><th scope="row">double get chance</th><td>その確率で、もう1匹釣れる</td></tr>
+      <tr><th scope="row">get exp</th><td>もらえるEXPが、その分だけ増える</td></tr>
+      <tr><th scope="row">star lottery</th><td>★の抽選が、その回数だけ増える。一番よい★になる</td></tr>
+    </table>
+    <h3>海域</h3>
+    <p>海には、いつもより釣りが有利になる「海域」が現れます。近くに出たら、ボートで行ってみてください。</p>
+  </div>
+</section>
+
+<section class="d3" id="shop">
+  <div class="in">
+    <h2>お店</h2>
+    <p>自分の島に3人の村人がいます。右クリックで話せます。</p>
+    <dl class="who">
+      <div><dt>買取屋</dt><dd>釣った魚を売る。「全部売る」でまとめて売れる</dd></div>
+      <div><dt>釣具屋</dt><dd>新しい釣竿を買う。最初の釣竿は、なくしても無料でもらえる</dd></div>
+      <div><dt>雑貨屋</dt><dd>ブロック、道具、ペット、特殊アイテムを買う</dd></div>
+    </dl>
+    <p>魚図鑑、島のコンパス、ランキングは、雑貨屋の特殊アイテムで使えるようになります。</p>
+  </div>
+</section>
+
+<section class="d3" id="pet">
+  <div class="in">
+    <h2>ペット</h2>
+    <p>連れて歩くと、釣りが有利になります。何が有利になるかは、ペットごとに違います。</p>
+    <ul>
+      <li>釣った魚を持って右クリックすると、餌になります。次にあげられるのは5分後です。</li>
+      <li>餌をあげると、なつきLvが上がり、能力も強くなります。</li>
+      <li>右クリックでお座り。もう一度で立ちます。</li>
+      <li>金床で名前を付けた名札を使うと、名前が付きます。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="d4" id="island">
+  <div class="in">
+    <h2>自分の島</h2>
+    <p>初めて入ると、あなた専用の島ができます。ほかの人は、島の物を壊したり取ったりできません。</p>
+    <ul>
+      <li>買ったブロックで、好きなように建てられます。</li>
+      <li>村人をなぐるとスポーンエッグになります。置いた場所に引っ越します。</li>
+      <li>「島のコンパス」で、ほかの人の島へ遊びに行けます。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="d5" id="book">
+  <div class="in">
+    <h2>今日のお題と図鑑</h2>
+    <p>お題は毎日3つ。夜の0時ごろに新しくなり、達成するとその場でお金がもらえます。</p>
+    <p>図鑑は、10種類集めるごとにごほうびがあります。同じ★を全部集めた時と、93種類を全部集めた時にも、特別なごほうびが待っています。</p>
+    <p class="hint">下の影が全部の魚です。何がいるかは、釣って確かめてください。</p>
+    <div id="kage" role="img" aria-label="93種類の魚の影"></div>
+  </div>
+</section>
+
+<section class="d6" id="rule">
+  <div class="in">
+    <h2>ふつうのマイクラと違う所</h2>
+    <ul>
+      <li>クラフトはできません。必要な物はお店で買います。</li>
+      <li>お腹はすきません。倒れても持ち物は残ります。</li>
+      <li>プレイヤー同士の攻撃はできません。</li>
+      <li>掘った物は、そのまま持ち物に入ります。</li>
+      <li>物は地面に捨てられません。いらない物はゴミ箱へ。</li>
+      <li>海に10秒つかると、自分の島に戻ります。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="d7" id="help">
+  <div class="in">
+    <h2>困った時</h2>
+    <details><summary>魚が全部同じ絵に見える</summary><p>リソースパックが入っていません。サーバーの一覧でこのサーバーを選び、「編集」から「サーバーリソースパック」を「有効」にして、入り直してください。</p></details>
+    <details><summary>中央ロビーに戻りたい</summary><p>持ち物の右下にある「メニュー」を右クリックして、「ロビーに戻る」を選びます。</p></details>
+    <p>サーバーに入れない時や、急に切れた時は、<a href="index.html#help">中央ロビーの「困った時」</a>を見てください。</p>
+    <p class="go"><a class="btn" href="index.html">中央ロビーに戻る</a></p>
+  </div>
+</section>
 </main>
-<footer>Botty Fishing! は非公式のワールドで、Mojang や Microsoft とは関係ありません。</footer>
+
+<footer><p>BottyPlayground は非公式のサーバーで、Mojang や Microsoft とは関係ありません。</p><a href="#top">水面に戻る</a></footer>
+<script src="settings.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
